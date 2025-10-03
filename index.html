@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Challenge page profile with HTML">
+  <title>Simple Webpage Profile</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1rem 0;
+    }
+    table, th, td {
+      border: 1px solid #333;
+    }
+    th, td {
+      padding: 8px;
+      text-align: left;
+    }
+    ul {
+      list-style-type: disc;
+      margin-left: 20px;
+    }
+    footer {
+      margin-top: 2rem;
+      padding: 1rem 0;
+      border-top: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header role="banner">
+    <h1 id="site-title">My Profile</h1>
+    <img src="/src/myprofile.png" alt="Foto profil saya" width="200">
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main role="main" aria-labelledby="site-title">
+    <!-- Tentang Saya -->
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p>Saya adalah seorang Frontend Developer berpengalaman yang fokus pada pengembangan website modern, responsif, dan ramah SEO. Terampil menggunakan <strong>React.js, Next.js, Tailwind CSS, serta optimasi performa website</strong>, saya membantu perusahaan, brand, dan startup membangun produk digital yang cepat, aman, dan mudah ditemukan di Google.</p>
+      <p>Berpengalaman mengerjakan berbagai proyek mulai dari landing page, company profile, e-commerce, hingga dashboard aplikasi, dengan perhatian besar pada UI/UX design agar setiap produk tidak hanya fungsional tetapi juga nyaman digunakan.</p>
+    </section>
+
+    <!-- Keahlian -->
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Keahlian Utama</h2>
+      <table aria-label="Tabel daftar keahlian utama">
+        <thead>
+          <tr>
+            <th scope="col">Keahlian</th>
+            <th scope="col">Tingkat Kemahiran</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>React.js</td>
+            <td>90%</td>
+          </tr>
+          <tr>
+            <td>Next.js</td>
+            <td>90%</td>
+          </tr>
+          <tr>
+            <td>TypeScript</td>
+            <td>90%</td>
+          </tr>
+          <tr>
+            <td>Tailwind CSS</td>
+            <td>90%</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Keterampilan -->
+    <section aria-labelledby="extra-skills-heading">
+      <h2 id="extra-skills-heading">Keterampilan</h2>
+      <ul>
+        <li>Responsive Design & UI/UX Implementation</li>
+        <li>Website Optimization (SEO & Performance)</li>
+        <li>Integrasi API & Pengembangan Aplikasi Web</li>
+      </ul>
+      <p>Saya percaya bahwa sebuah website bukan hanya tampilan, tetapi juga alat bisnis yang kuat bila dibangun dengan baik. Terbuka untuk kesempatan baru, kolaborasi proyek, dan networking. Mari terhubung!</p>
+    </section>
+
+    <!-- Sosial Media -->
+    <section aria-labelledby="social-heading">
+      <h2 id="social-heading">Media Sosial</h2>
+      <ul aria-label="Daftar tautan media sosial">
+        <li>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Logo Facebook" width="24">
+          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi profil Facebook saya">My Facebook</a>
+        </li>
+        <li>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Logo Instagram" width="24">
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi profil Instagram saya">My Instagram</a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- FOOTER / KONTAK -->
+  <footer role="contentinfo" aria-labelledby="contact-heading">
+    <h2 id="contact-heading">Kontak</h2>
+    <form action="/kirim" method="post" aria-label="Formulir kontak">
+      <div>
+        <label for="email">Alamat Email:</label><br>
+        <input type="email" id="email" name="email" required aria-required="true">
+      </div>
+      <br>
+      <div>
+        <label for="tujuan">Tujuan Kontak:</label><br>
+        <select id="tujuan" name="tujuan" required aria-required="true">
+          <option value="" disabled selected>Pilih Tujuan</option>
+          <option value="pertanyaan_umum">Pertanyaan Umum</option>
+          <option value="kerja_sama">Kerja Sama</option>
+          <option value="umpan_balik">Umpan Balik</option>
+        </select>
+      </div>
+      <br>
+      <button type="submit">Kirim</button>
+    </form>
+  </footer>
+</body>
+</html>
